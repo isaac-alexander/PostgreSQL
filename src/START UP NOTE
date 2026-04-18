@@ -1,0 +1,11 @@
+Start pgAdmin4
+Connect to Server
+Find Database
+Click on the [Database] option on in the menu on the left:
+Open Query Tool
+You should find a database named postgres, right-click it choose the "Query Tool":
+Query Tool
+In the Query Tool we can start executing SQL statements.
+Write SQL Statements
+Execute SQL Statements
+To execute a SQL statement, click the "Play" button above the input box:

@@ -1,0 +1,39 @@
+Select Data
+To retrieve data from a data base, we use the SELECT statement.
+
+1.Specify Columns
+By specifying the column names, we can choose which columns to select:
+
+Example1
+SELECT brand, year FROM cars;
+
+Result:
+ brand  | year
+--------+------
+ Ford   | 1964
+ Volvo  | 1968
+ BMW    | 1978
+ Toyota | 1975
+(4 rows)
+
+Example2 using demo customer table
+
+SELECT customer_name, country FROM customers;
+
+2.Return ALL Columns
+Specify a * instead of the column names to select all columns:
+
+Example1
+SELECT * FROM cars;
+
+Result:
+ brand  |  model  | year
+--------+---------+------
+ Ford   | Mustang | 1964
+ Volvo  | p1800   | 1968
+ BMW    | M1      | 1978
+ Toyota | Celica  | 1975
+(4 rows)
+
+Example 2 using demo customer table
+SELECT * FROM customers;
